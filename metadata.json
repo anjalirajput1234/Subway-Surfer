@@ -1,0 +1,6 @@
+{
+  "name": "My Subway Surfer",
+  "description": "A playable three-lane endless subway runner with perspective canvas graphics, trains, barriers, coins, and high score tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
